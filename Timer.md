@@ -1,5 +1,5 @@
 # 使い方
-Other Behaviopur ：実際の処理を実行する Udon を設定してください。<br>
+Other Behaviour ：実際の処理を実行する Udon を設定してください。<br>
 Auto Start ：Start()のタイミングで自動開始する場合はチェックしてください。<br>
 Delay Call Is Global ：グローバルで呼び出したい場合はチェックしてください。<br>
 Delay Call Network Target ： グローバル呼び出しの場合の通知先を設定してください。<br>
