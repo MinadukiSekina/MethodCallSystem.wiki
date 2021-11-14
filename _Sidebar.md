@@ -1,4 +1,4 @@
-#はじめに / Getting Started
+# はじめに / Getting Started
 * [[home]]
 
 # 使い方 / How to use
